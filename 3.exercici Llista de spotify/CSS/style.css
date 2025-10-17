@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+
+
+
+
+body{
+    background-color: rgb(17, 16, 17);
+    color: white;
+}
+
+
+.fila_titulos{
+    background-color: rgb(2, 31, 27);
+}
+.numero{
+    float: left;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+span{
+    display: block;
+}
+img{
+    float: left;
+    margin-right: 20px;
+}
+
+.col1{
+    width: 330px;
+}
+.col2{
+    width: 180px;
+}
+.col3{
+    width: 200px;
+}
+.col4{
+    width: 190px;
+}
+.filas:hover{
+    background-color: rgb(84, 0, 105);
+}
